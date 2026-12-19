@@ -1,0 +1,5 @@
+# Outputs written when the notebook runs (datasets, detections, checkpoints, results)
+diffmot_work/
+diffmot_smoke/
+.ipynb_checkpoints/
+__pycache__/
