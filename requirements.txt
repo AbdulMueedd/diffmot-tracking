@@ -1,0 +1,11 @@
+numpy
+scipy
+torch
+pandas
+matplotlib
+opencv-python-headless
+tabulate
+huggingface_hub
+remotezip
+ultralytics
+trackeval @ git+https://github.com/JonathonLuiten/TrackEval.git
